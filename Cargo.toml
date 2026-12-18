@@ -1,0 +1,18 @@
+[package]
+name = "ara1979"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1979 Apple and Orchard Notebook - apple varieties, storage and orchard notebook, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1979"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1979"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
